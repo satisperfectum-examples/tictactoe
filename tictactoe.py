@@ -1,4 +1,5 @@
-#+title: Tictdef output_field():
+#+title: Tict
+def output_field():
     for x in gamefield:
         print(x)
 
